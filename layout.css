@@ -1,0 +1,69 @@
+@font-face {
+  font-family: northern dracula;
+  src: url(fonts/NorthernDracula-Regular.woff);
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.menu {
+  display: flex;
+  text-decoration: none;
+  list-style-type: none;
+  list-style: none;
+  justify-content: space-around;
+  flex-direction: row;
+  flex-grow: 1;
+  text-align: center;
+  font-family: "Courier New", Courier, monospace;
+  font-size: xx-large;
+  align-items: center;
+  color: antiquewhite;
+}
+/* text-decoration: line-through; */
+
+.cta-btn {
+  outline: 1px solid #757575;
+  color: rgb(0, 0, 0);
+  padding: 10px 20px;
+  background-color: whitesmoke;
+  display: block;
+  border: 5rem;
+  /* margin: auto; */
+  font-family: "Courier New", Courier, monospace;
+  text-align: center;
+}
+.a:hover {
+  background-color: black;
+  color: antiquewhite;
+}
+h1 {
+  font-family: "Courier New", Courier, monospace;
+  text-decoration: line-through;
+  letter-spacing: 0.5rem;
+  color: whitesmoke;
+  text-align: center;
+  margin: 1.5rem 5rem 5rem 5rem;
+}
+
+h1:hover {
+  text-decoration: none;
+  transition: text-decoration 0.3.s;
+}
+
+.grid_1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.pic:hover {
+  outline: 1px solid #757575;
+}
+img {
+  width: 100%;
+}
+.dlclass {
+  list-style: none;
+  color: white;
+}
