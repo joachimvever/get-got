@@ -45,8 +45,6 @@ a {
   background-color: whitesmoke;
   display: block;
   border: 5rem;
-  font-family:;
-  /* margin: auto; */
   text-align: center;
 }
 .cta-btn:hover {
@@ -85,17 +83,9 @@ h1:hover {
   max-width: 100%;
   height: 100%;
   object-fit: contain;
-
-  .img:hover {
-    outline: 1px solid #757575;
-  }
 }
+
 .dlclass {
   list-style: none;
   color: white;
 }
-/* .span_2x2 {
-  display: block;
-  grid-column: span 2;
-  grid-row: span 2;
-} */
