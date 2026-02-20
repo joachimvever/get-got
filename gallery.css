@@ -26,7 +26,8 @@ a {
 .centertwo {
   display: grid;
   place-items: center;
-  height: 100vh;
+  height: 20vh;
+  font-family: "Courier New", Courier, monospace;
 }
 
 .menu {
@@ -79,8 +80,8 @@ h1:hover {
 
 .gallery {
   display: grid;
-  /* grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); */
-  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  /* grid-template-columns: 1fr 1fr 1fr; */
 }
 
 .gallery-item {
@@ -99,11 +100,11 @@ img {
 }
 
 img:hover {
-  outline: 1.5px solid #000000;
+  outline: 0.5px solid #000000;
 }
 
 .dlclass {
-  list-style: none;
+  list-style: circle;
   color: white;
 }
 .footerman {
