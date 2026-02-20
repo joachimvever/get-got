@@ -10,7 +10,7 @@
 }
 a {
   text-decoration: none;
-  color: black;
+  color: rgb(255, 255, 255);
 }
 .bodyy {
   background-image: url(img/filmgrain.gif);
@@ -37,8 +37,8 @@ a {
   align-items: center;
   color: antiquewhite;
   border: solid black;
+  background-image: url(img/filmgrain.gif);
 }
-/* text-decoration: line-through; */
 
 .cta-btn {
   outline: 1px solid #757575;
@@ -66,11 +66,6 @@ h1:hover {
   text-decoration: none;
   transition: text-decoration 0.3.s;
 }
-
-/* .grid_1-1-1 {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-} */
 
 .pic:hover {
   outline: 1px solid #757575;
@@ -100,4 +95,20 @@ img:hover {
 .dlclass {
   list-style: none;
   color: white;
+}
+.footerman {
+  display: grid;
+  place-items: center;
+  height: 10vh;
+  font-family: "Courier New", Courier, monospace;
+  border: solid black;
+  background-image: url(img/filmgrain.gif);
+  color: whitesmoke;
+}
+.yolo {
+  text-decoration: line-through;
+}
+.yolo:hover {
+  text-decoration: none;
+  transition: text-decoration 0.3.s;
 }
