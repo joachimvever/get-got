@@ -76,10 +76,15 @@ h1:hover {
   outline: 1px solid #757575;
 }
 
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 3fr));
+}
+
 .img {
   max-width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 
   .img:hover {
     outline: 1px solid #757575;
@@ -94,8 +99,3 @@ h1:hover {
   grid-column: span 2;
   grid-row: span 2;
 } */
-
-.gallery-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 3fr));
-}
