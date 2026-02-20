@@ -103,10 +103,10 @@ img:hover {
   outline: 0.5px solid #000000;
 }
 
-.dlclass {
+/* .dlclass {
   list-style: circle;
   color: white;
-}
+} */
 .footerman {
   display: grid;
   place-items: center;
