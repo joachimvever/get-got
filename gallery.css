@@ -10,7 +10,7 @@
 }
 a {
   text-decoration: none;
-  color: rgb(255, 255, 255);
+  color: black;
 }
 .bodyy {
   background-image: url(img/filmgrain.gif);
@@ -37,7 +37,6 @@ a {
   align-items: center;
   color: antiquewhite;
   border: solid black;
-  background-image: url(img/filmgrain.gif);
 }
 
 .cta-btn {
@@ -86,6 +85,10 @@ img {
   border: solid black;
   max-width: 400px;
   max-height: 400px;
+  object-fit: cover;
+  object-position: center;
+  width: 100%;
+  height: 100%;
 }
 
 img:hover {
