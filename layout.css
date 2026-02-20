@@ -1,3 +1,9 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 @font-face {
   font-family: northern dracula;
   src: url(fonts/NorthernDracula-Regular.woff);
@@ -5,6 +11,15 @@
 a {
   text-decoration: none;
   color: black;
+}
+.bodyy {
+  background-image: url(img/filmgrain.gif);
+}
+
+.center {
+  display: grid;
+  place-items: center;
+  height: 100vh;
 }
 
 .menu {
@@ -30,13 +45,13 @@ a {
   background-color: whitesmoke;
   display: block;
   border: 5rem;
+  font-family:;
   /* margin: auto; */
-  font-family: "Courier New", Courier, monospace;
   text-align: center;
 }
-.a:hover {
-  background-color: black;
-  color: antiquewhite;
+.cta-btn:hover {
+  color: whitesmoke;
+  background-color: rgb(17, 16, 16);
 }
 h1 {
   font-family: "Courier New", Courier, monospace;
@@ -52,18 +67,35 @@ h1:hover {
   transition: text-decoration 0.3.s;
 }
 
-.grid_1-1-1 {
+/* .grid_1-1-1 {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-}
+} */
 
 .pic:hover {
   outline: 1px solid #757575;
 }
-img {
-  width: 100%;
+
+.img {
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  .img:hover {
+    outline: 1px solid #757575;
+  }
 }
 .dlclass {
   list-style: none;
   color: white;
+}
+/* .span_2x2 {
+  display: block;
+  grid-column: span 2;
+  grid-row: span 2;
+} */
+
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 3fr));
 }
