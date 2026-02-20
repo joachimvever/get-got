@@ -89,7 +89,7 @@ h1:hover {
   object-position: center;
 }
 
-img {
+.gallery img {
   border: solid black;
   max-width: 400px;
   max-height: 400px;
@@ -103,10 +103,14 @@ img:hover {
   outline: 0.5px solid #000000;
 }
 
-/* .dlclass {
-  list-style: circle;
-  color: white;
-} */
+.dlnone {
+  /* list-style: none; */
+  color: black;
+  display: grid;
+  place-items: center;
+  height: 10vh;
+  font-family: "Courier New", Courier, monospace;
+}
 .footerman {
   display: grid;
   place-items: center;
