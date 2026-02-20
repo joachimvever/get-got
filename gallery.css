@@ -137,7 +137,9 @@ h1:hover {
 }
 .dtnone {
   font-weight: bold;
+  font-family: "Courier New", Courier, monospace;
 }
 .ddnone {
   font-style: italic;
+  font-family: "Courier New", Courier, monospace;
 }
